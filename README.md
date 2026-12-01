@@ -18,7 +18,7 @@
 
 在 Loon 的「插件 → 添加插件」中，将 URL 设为：
 
-`https://raw.githubusercontent.com/XM040523/loon-wechat-moments-ads/main/WeChat_Moments_Ads_Conservative.lpx`
+`https://xm040523.github.io/loon-wechat-moments-ads/WeChat_Moments_Ads_Conservative.lpx`
 
 Loon 会从插件头部读取名称。添加并启用后观察朋友圈广告、普通图片、视频及广告卡片的关闭按钮；若有误伤，关闭插件即可。
 
