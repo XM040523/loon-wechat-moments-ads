@@ -1,0 +1,9 @@
+#!name = 微信朋友圈去广告（低误伤）
+#!desc = 只拦截一个疑似微信广告域；不拦朋友圈图片/视频 CDN
+#!author = Codex
+#!category = 去广告
+#!tag = 微信
+
+[Rule]
+# 上游候选插件标注为“微信广告”的精确主机名；不拦媒体 CDN 和广告 UI 资源域
+DOMAIN,wxsmw.wxs.qq.com,REJECT
